@@ -12,8 +12,9 @@ Meu foco de desenvolvimento está em jogos e em C#, com interesse em criar exper
 ## 🧑🏻‍🎓 Formação
 - Graduado em Ciências das Religiões (UFPB)
 - Mestre em Ciêncais das Religiões (UFPB)
-- Graduando em Ciência da Computação (UFPB) - 7º Período
+- Graduando em Ciência da Computação (UFPB) [Concluinte]
 
 ## 🔬 Habilidades
-- Foco em C#
-- Foco em análise e desenvolvimento de IA para games
+- Desenvolvimento em C#
+- Desenvolvimento de Jogos em Unity
+- Desenvolvimento de IA (StateMachine) para jogos
